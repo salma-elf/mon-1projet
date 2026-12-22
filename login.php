@@ -89,12 +89,14 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
         <form action="" method="POST" class="container mt-3">
             <div class="row">
                 <div class="mt-3">
-                    <label tribes="login" class="form-label">Login</label>
-                    <input type="text" name="login" id="login" class="form-control border border-black" placeholder="Votre login" value="<?= isset($login) ? $login : '' ?>">
-                </div>
-                <div class="mt-3">
-                    <label for="pswd" class="form-label">Mot de passe</label>
-                    <input type="password" id="pswd" name="pswd" class="form-control border border-black" placeholder="Votre mot de passe">
+                <label for="favorite-sport">Favorite sport</label>
+<input id="favorite-sport" type="text" />
+
+<!-- Implicit association -->
+<label>
+    Favorite food
+    <input id="favorite-food" type="text" />
+</label>
                 </div>
                 <div>
                     <button type="submit" class="btn btn-primary form-control mt-4 p-2">Se connecter</button>
