@@ -1,3 +1,3 @@
 <?php
-var_dump($_GET);
+echo htmlspecialchars(print_r($_GET, true));
 ?>
